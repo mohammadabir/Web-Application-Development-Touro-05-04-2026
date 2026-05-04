@@ -1,0 +1,42 @@
+/*Mohammad Abir and Date : 03/28/2026*/
+
+body {
+    color: #000000;
+    background-color: #B8D1EB;
+    font-family: 'Times New Roman', serif;
+}
+
+#outerwrapper {
+    width: 70%;
+    margin: 0 auto 0 auto;
+    
+}
+    
+footer {
+    font-size: 0.75em;
+    text-align: center;
+    clear: both;
+}
+
+#main {
+    background-color: #c5a98b;
+    padding: 10px;
+    clear: both;
+    
+}
+
+img {
+    float: left;
+    margin-right: 3%;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.floatright {
+    float: right;
+    margin-left: 3%;
+}
+
+

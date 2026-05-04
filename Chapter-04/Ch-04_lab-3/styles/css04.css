@@ -1,0 +1,38 @@
+/*__Mohammad Abir
+    03/29/2026__*/
+
+#main{
+    width: 90%;
+    margin: 0 auto 0 auto;
+    padding : 2%;
+    background-color: #d7d7d7;
+}
+
+h1{
+    color: #cf0000; 
+}
+
+p{
+    border: blue 1px solid;
+}
+
+.floatleft{
+    float: left;
+}
+
+.clearfloat{
+    clear: both;
+}
+
+.floatright{
+    float: right;
+}
+
+nav li{
+    list-style-type: none;
+    display: inline;
+}
+
+.cssterm{
+    font-weight: bold;
+}

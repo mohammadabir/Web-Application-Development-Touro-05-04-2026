@@ -1,0 +1,51 @@
+/* Abir Mohammad - Current Date */
+
+.float-right {
+    float: right;
+    margin: 0 0 2% 2%;
+}
+
+.float-left {
+    float: left;
+    margin: 0 2% 2% 0;
+}
+
+.clear-float {
+    clear: both;
+}
+
+#page-wrapper {
+    width: 70%;
+    margin: 0 auto;
+}
+
+body {
+    color: #663300;
+    font-family: Play, Cabin, sans-serif;
+}
+
+#main {
+    background-color: #E0D6CC;
+    padding: 5%;
+}
+
+nav ul {
+    padding: 0%;
+}
+
+nav li {
+    list-style-type: none;
+    display: inline;
+}
+
+.center-img {
+    display: block;
+    margin: 0 auto;
+    
+}
+
+/* Responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}

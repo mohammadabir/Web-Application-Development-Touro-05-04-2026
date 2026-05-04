@@ -1,0 +1,34 @@
+/*Mohammad Abir Date : 03/29/2026*/
+
+body {
+    color: black;
+    font-family: Calibri, sans-serif;
+    background-color: #FF9900;
+}
+
+#wrapper{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.floatleft {
+    float: left;
+    margin-right: 2%;
+}
+
+.floatright {
+    float: right;
+    margin-left: 2%;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+.boldtext {
+    font-weight: bold;
+}
+
+dt {
+    font-weight: bold;
+}

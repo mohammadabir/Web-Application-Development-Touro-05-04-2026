@@ -1,0 +1,56 @@
+/* Style sheet created by: Mohammad Abir & 05/04/2026 */
+
+body {
+	background: url(beach.jpg) no-repeat center center fixed;
+
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+header {
+	height: 5em;
+	background-color: #FFFFFF;
+	margin-bottom: 0.5em;
+}
+header {
+  opacity: 0.65;
+}
+
+nav {
+	height: 2em;
+	background-color: #FFFFFF;
+	margin-bottom: 1em;
+}
+
+
+nav {
+  opacity: 0.6;
+}
+
+main {
+	height: 15em;
+	background-color: #FFFFFF;
+	margin-bottom: 1em;
+	display: block;
+}
+
+main {
+  opacity: 0.55;
+}
+
+footer {
+	height: 3em;
+	background-color: #FFFFFF;
+	font-size: 0.8em;
+}
+
+footer {
+  opacity: 0.5;
+}
+
+
+
+
+
