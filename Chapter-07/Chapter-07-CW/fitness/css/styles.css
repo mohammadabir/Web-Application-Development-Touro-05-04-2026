@@ -226,7 +226,7 @@ article{
 }
 /* Style for image element contained within the main article element */
 main article img{
-    border: solid 0.1em;
+    border: solid 0.1em #1D1D1C;
     margin-left:  auto;
     margin-right: auto;
 }
